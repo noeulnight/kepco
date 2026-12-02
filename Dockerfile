@@ -24,6 +24,8 @@ RUN pnpm run build
 
 FROM base AS runtime
 
+RUN apk upgrade --no-cache
+
 WORKDIR /app
 
 ENV NODE_ENV=production
